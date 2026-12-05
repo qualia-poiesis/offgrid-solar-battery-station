@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-offgrid-solar-battery-station",
+      "kind": "compile",
+      "source": "source/offgrid-solar-battery-station.vibe",
+      "out": "dist/offgrid-solar-battery-station.hmc"
+    }
+  ]
+}

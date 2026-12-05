@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "offgrid-solar-battery-station",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/offgrid-solar-battery-station",
+  "entry_source": "source/offgrid-solar-battery-station.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
