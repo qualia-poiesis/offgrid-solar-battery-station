@@ -10,7 +10,7 @@
 
 - **Class:** `made:EnergyFacility`
 - **SI Dimensions:** `3.60 m (L) × 2.50 m (W) × 1.85 m (H)` · **Mass:** `1480.0 kg`
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs and the 'Solar Microgrid & Battery Storage / Transitional Safe-Haven Baseline' illustration.
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from <workspace>/poiesis/game-demo/crates/rolling-commons-shell/src/asset_catalog.rs and the 'Solar Microgrid & Battery Storage / Transitional Safe-Haven Baseline' illustration.
 
 ## 2. Authored Sub-Assemblies & Multi-Clip Kinetics (`29` parts, `42` morphism calls)
 

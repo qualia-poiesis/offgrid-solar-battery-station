@@ -22,7 +22,7 @@
 @prefix port:   <urn:qualia:design:offgrid-solar-battery-station:port:> .
 
 design:rev1 a made:Artefact , made:EnergyFacility , dcat:Dataset ;
-    owl:sameAs <did:q42:design:offgrid_solar_battery_station> ;
+    qualia:hasQualifiedIdentifier <did:q42:design:offgrid_solar_battery_station> ;
     dct:identifier <urn:qualia:design:offgrid-solar-battery-station:rev1> , <did:q42:design:offgrid_solar_battery_station> ;
     rdfs:label "Decentralized Solar Microgrid, LiFePO4 Battery Bank & Charging Station"@en ;
     dct:title "Decentralized Solar Microgrid, LiFePO4 Battery Bank & Charging Station — Holographic 10D v2 & Hypermedia (.hmc) Digital Twin"@en ;
@@ -142,6 +142,7 @@ design:HumanRightsAttributionRule a q42:N3LogicRule ;
     q42:consequent "design:rev1 q42:humanRightsAttributionProtected true" .
 
 @prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
 <https://qualia.poiesis.org/entities/offgrid-solar-battery-station> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .

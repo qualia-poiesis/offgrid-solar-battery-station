@@ -4,9 +4,10 @@
 @prefix owl:    <http://www.w3.org/2002/07/owl#> .
 @prefix design: <urn:qualia:design:offgrid-solar-battery-station:> .
 @prefix member: <urn:qualia:member:offgrid-solar-battery-station:> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
 
 design:rev1 a dcat:Dataset ;
-    owl:sameAs <did:q42:design:offgrid_solar_battery_station> ;
+    qualia:hasQualifiedIdentifier <did:q42:design:offgrid_solar_battery_station> ;
     dct:title "Decentralized Solar Microgrid, LiFePO4 Battery Bank & Charging Station Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/qualia-poiesis> ;
     dcat:landingPage <https://github.com/qualia-poiesis/offgrid-solar-battery-station> ;

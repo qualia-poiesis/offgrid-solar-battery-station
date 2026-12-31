@@ -22,7 +22,7 @@
 @prefix port:   <urn:qualia:design:offgrid-solar-battery-station:port:> .
 
 design:rev1 a made:Artefact , made:EnergyFacility , dcat:Dataset ;
-    owl:sameAs <did:q42:design:offgrid_solar_battery_station> ;
+    rdfs:seeAlso <did:q42:design:offgrid_solar_battery_station> ;
     dct:identifier <urn:qualia:design:offgrid-solar-battery-station:rev1> , <did:q42:design:offgrid_solar_battery_station> ;
     rdfs:label "Decentralized Solar Microgrid, LiFePO4 Battery Bank & Charging Station"@en ;
     dct:title "Decentralized Solar Microgrid, LiFePO4 Battery Bank & Charging Station — Holographic 10D v2 & Hypermedia (.hmc) Digital Twin"@en ;

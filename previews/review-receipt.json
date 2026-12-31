@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 36464,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\offgrid-solar-battery-station-20261121-013802-7b186d\\offgrid-solar-battery-station.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/offgrid-solar-battery-station-20261121-013802-7b186d/offgrid-solar-battery-station.10d",
     "sha256": "28d4bfeeeee64fa638b5349618bbf81f16d62f46deffbee1bb348d6cff81a94c"
   },
   "textures": {
